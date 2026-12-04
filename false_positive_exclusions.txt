@@ -4,21 +4,23 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+Audiojungle
+Blogger
 Chatujme.cz
 Codolio
+DeviantArt
 Discord.bio
 GaiaOnline
 GeeksforGeeks
-HackerNews
 Hashnode
-Houzz
 Hubski
 Instapaper
+Itch.io
 Linktree
+Minecraft
 ObservableHQ
 Odysee
 PCGamer
-Pornhub
 Pychess
 Rarible
 Realmeye
@@ -30,6 +32,7 @@ Shelf
 SlideShare
 Splice
 Spotify
+Trakt
 TryHackMe
 Velomania
 Vero
