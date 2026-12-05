@@ -1,11 +1,8 @@
-APClips
 Airliners
 AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-Audiojungle
-Blogger
 Chatujme.cz
 Codolio
 DeviantArt
@@ -15,13 +12,11 @@ GeeksforGeeks
 Hashnode
 Hubski
 Instapaper
-Itch.io
 Linktree
 Minecraft
 ObservableHQ
 Odysee
 PCGamer
-Pychess
 Rarible
 Realmeye
 Reddit
@@ -30,7 +25,6 @@ RocketTube
 Scribd
 Shelf
 SlideShare
-Splice
 Spotify
 Trakt
 TryHackMe
@@ -48,4 +42,3 @@ mercadolivre
 opennet
 phpRU
 social.tchncs.de
-xHamster
