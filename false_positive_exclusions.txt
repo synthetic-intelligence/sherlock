@@ -14,8 +14,10 @@ GeeksforGeeks
 Hashnode
 Hubski
 Instapaper
+Kongregate
 Linktree
 Memrise
+Minecraft
 ObservableHQ
 Odysee
 PCGamer
@@ -44,4 +46,5 @@ mercadolivre
 opennet
 phpRU
 social.tchncs.de
+threads
 xHamster
