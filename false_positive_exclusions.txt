@@ -3,6 +3,7 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+BabyRu
 Championat
 Chatujme.cz
 Codolio
@@ -18,7 +19,6 @@ Linktree
 Memrise
 ObservableHQ
 Odysee
-OurDJTalk
 PCGamer
 Rarible
 Realmeye
@@ -29,7 +29,6 @@ Scribd
 Shelf
 SlideShare
 Spotify
-Trakt
 TryHackMe
 Velomania
 Vero
@@ -37,11 +36,11 @@ Wikipedia
 YandexMusic
 authorSTREAM
 dailykos
-eintracht
 fixya
 hunting
 igromania
 interpals
 mercadolivre
 opennet
+phpRU
 social.tchncs.de
