@@ -3,15 +3,17 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+Audiojungle
 Blogger
 Championat
 Chatujme.cz
 Codolio
-DeviantArt
 Discord.bio
 GaiaOnline
 GeeksforGeeks
+Gravatar
 Hashnode
+Houzz
 Hubski
 Instapaper
 Kongregate
@@ -19,6 +21,7 @@ Linktree
 Memrise
 ObservableHQ
 Odysee
+OurDJTalk
 PCGamer
 Rarible
 Realmeye
@@ -42,5 +45,7 @@ hunting
 igromania
 interpals
 mercadolivre
+nnRU
 opennet
+phpRU
 social.tchncs.de
